@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Student List</h2>
+
+<table border="1">
+</tr>
+
+    <th>Name</th>
+    <th>Marks</th>
+    <th>Update</th>
+    <th>Delete</th>
+</tr>
+
+{% for student in students %}
+<tr>
+    <td>{{ student.name }}</td>
+    <td>{{ student.marks }}</td>
+    <td><a href="/update/{{ loop.index0 }}">Update</a></
+td>
+    <td><ahref="/delete/{{ loop.index0 }}">Delete</a></
+</tr>
+{% endfor %}
+</table>
+
+<br> 
+<a href="/add">Add More</a>
+</body>
+</html>

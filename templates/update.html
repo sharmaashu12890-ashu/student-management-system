@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Update Marks</h2>
+<form method="POST">
+    Name:{{ student.name }}<br><br>
+
+    New Marks:
+    <input type="number" name="marks"
+value="{{ student.marks }}">
+
+    <br><br>
+
+    <input type="submit" value="Update">
+</form>
+
+</body>
+</html>
